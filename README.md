@@ -2,7 +2,7 @@
 - 😲I’m interested in web development 
 - 📖 🤓I’m currently learning in aau 
 -  I’m looking to collaborate on front-end development 
-- 📫 How to reach me (*lovejossem@gmail.com 
+- 📫 How to reach me (lovejossem@gmail.com) 
 - 🧐 Pronouns: love jossem
 -  🤪Fun fact: I don't  have a laptop 
 
